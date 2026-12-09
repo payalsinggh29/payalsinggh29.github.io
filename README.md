@@ -10,25 +10,23 @@ I'm Payal Singh a Business Data Analyst with 2 years of hands-on experience in d
 
 ## Features
 
-- Responsive design that works on desktop, tablet and mobile
-- Dark theme with a purple accent
-- Sticky navigation bar with a mobile menu
-- Typewriter effect in the hero section
-- Scroll animations
-- Sections: Home, About, Skills, Expertise, Experience, Key Work, Education, Certifications and Contact
-- Working contact form (via Formspree)
-- Downloadable CV button
+- Clean, modern layout with a **light / dark theme toggle** (remembers the visitor's choice)
+- Hero with an "open to roles" status, clear calls to action and the tools I work with
+- **Impact strip** with headline numbers
+- **Case studies** written as Problem → What I did → Result, with filter buttons
+- **Dashboards** gallery with live, interactive dashboards
+- "How I work" process, grouped skills, experience timeline, education and certifications
+- Contact section with email, copy-email button, LinkedIn and CV
+- Responsive on desktop, tablet and mobile; respects "reduce motion" settings
 
 ## Built With
 
-- HTML5
-- [Tailwind CSS](https://tailwindcss.com/) (loaded from a CDN)
-- [AOS](https://michalsnik.github.io/aos/) for scroll animations
-- [Feather Icons](https://feathericons.com/)
-- [Formspree](https://formspree.io/) for the contact form
+- HTML5 and plain CSS (no framework, no build step)
+- [Inter](https://fonts.google.com/specimen/Inter) font from Google Fonts
+- [Feather Icons](https://feathericons.com/) (inlined as SVG, so nothing extra loads)
 - Hosted on [GitHub Pages](https://pages.github.com/)
 
-No installation, build step or package manager is needed. The whole site is a single `index.html` file.
+The whole site is a single `index.html` file.
 
 ## Project Structure
 
@@ -36,14 +34,13 @@ No installation, build step or package manager is needed. The whole site is a si
 payalsinggh29.github.io/
 ├── index.html                  # The entire website
 ├── README.md                   # This file
-└── assets/
-    ├── profile.png             # Profile photo (optional)
-    ├── hero-wallpaper.jpg      # Background for Hero and About (optional)
-    ├── footer.jpg              # Background for Contact (optional)
-    └── Payal_Singh_Resume.pdf  # CV used by the Download CV button
+├── assets/
+│   ├── profile.png             # Profile photo
+│   └── Payal_Singh_Resume.pdf  # CV used by the Download CV buttons
+└── dashboards/
+    ├── kmart-sales.html        # Interactive dashboard
+    └── thumbs/kmart-sales.jpg  # Card preview image (about 800x500)
 ```
-
-Image files are optional. If one is missing, the site falls back to a dark gradient (or the "PS" initials in place of the photo).
 
 ## Run Locally
 
@@ -64,20 +61,12 @@ An internet connection is needed so the Tailwind, AOS and icon files can load.
 
 | What to change | Where to find it in `index.html` |
 |---|---|
-| Colours | Search for `--accent` near the top of the file |
-| Typewriter sentence | Search for `const text =` |
+| Colours (both themes) | Search for `--accent` near the top of the file |
+| Headline numbers | Search for `IMPACT STRIP` |
+| Add a case study | Search for `TO ADD A CASE STUDY` and copy one `<article class="case">` block |
+| Add a dashboard | Search for `TO ADD A DASHBOARD` and follow the steps |
 | Experience, skills and education text | Edit the matching section (`id="experience"`, `id="skills"`, and so on) |
-| Add a skill | Copy a `<div class="skill"` line and change the icon and label |
-| Add a project | Copy the commented project card in the Key Work section and remove the comment markers |
-| Icons | Pick names from [feathericons.com](https://feathericons.com/) |
-
-## Set Up the Contact Form
-
-1. Create a free account at [formspree.io](https://formspree.io/).
-2. Click **New Form** and enter your email address.
-3. Copy your form link, for example `https://formspree.io/f/abcd1234`.
-4. In `index.html`, search for `YOUR_FORM_ID` and replace it with the code at the end of your link (`abcd1234`).
-5. Save and commit the file. Submissions will arrive in your inbox.
+| Icons | Copy the SVG for an icon from [feathericons.com](https://feathericons.com/) |
 
 ## Contact
 
