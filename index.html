@@ -95,6 +95,7 @@
         <a href="#skills">Skills &amp; Expertise</a>
         <a href="#experience">Experience</a>
         <a href="#work">Key Work</a>
+        <a href="#dashboards">Dashboards</a>
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
@@ -112,6 +113,7 @@
       <a href="#skills">Skills &amp; Expertise</a>
       <a href="#experience">Experience</a>
       <a href="#work">Key Work</a>
+      <a href="#dashboards">Dashboards</a>
       <a href="#education">Education</a>
       <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
@@ -441,6 +443,37 @@
             </div>
           </a>
         -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DASHBOARDS ================= -->
+  <!--
+    TO ADD A DASHBOARD:
+    1. Put the dashboard HTML file in the dashboards/ folder (e.g. dashboards/my-dashboard.html).
+    2. Put a screenshot (about 800x500) in dashboards/thumbs/ (e.g. dashboards/thumbs/my-dashboard.jpg).
+    3. Copy one of the <a> card blocks below and change the link, image, chip, title and description.
+  -->
+  <section id="dashboards" class="section">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 h-title text-center" data-aos="fade-up">Dashboards</h2>
+      <p class="text-gray-400 text-center mb-10" data-aos="fade-up">Interactive dashboards. Click a card to open it and try the filters.</p>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+
+        <a href="./dashboards/kmart-sales.html" target="_blank" rel="noopener" class="card hover-up overflow-hidden block" data-aos="fade-up">
+          <div class="relative h-44">
+            <img src="./dashboards/thumbs/kmart-sales.jpg" alt="KMART Sales Dashboard preview" class="absolute inset-0 w-full h-full object-cover object-top" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <span class="chip absolute bottom-3 left-3">Sales Analytics</span>
+          </div>
+          <div class="p-5">
+            <h3 class="text-xl font-semibold text-white">KMART Sales Dashboard</h3>
+            <p class="text-gray-400 mt-2 text-sm">Online vs store sales across 4,505 records, with filters by year, state, type and category. <strong class="text-gray-200">$3.19M total sales analysed.</strong></p>
+            <span class="inline-flex items-center gap-1 mt-3 text-sm font-semibold" style="color: var(--accent);">Open dashboard <i data-feather="external-link" class="w-4 h-4"></i></span>
+          </div>
+        </a>
+
       </div>
     </div>
   </section>
