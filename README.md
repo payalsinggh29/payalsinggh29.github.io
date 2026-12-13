@@ -12,8 +12,6 @@ I'm Payal Singh a Business Data Analyst with 2 years of hands-on experience in d
 
 - Clean, modern layout with a **light / dark theme toggle** (remembers the visitor's choice)
 - Hero with an "open to roles" status, clear calls to action and the tools I work with
-- **Impact strip** with headline numbers
-- **Case studies** written as Problem → What I did → Result, with filter buttons
 - **Dashboards** gallery with live, interactive dashboards
 - "How I work" process, grouped skills, experience timeline, education and certifications
 - Contact section with email, copy-email button, LinkedIn and CV
@@ -62,8 +60,6 @@ An internet connection is needed so the Tailwind, AOS and icon files can load.
 | What to change | Where to find it in `index.html` |
 |---|---|
 | Colours (both themes) | Search for `--accent` near the top of the file |
-| Headline numbers | Search for `IMPACT STRIP` |
-| Add a case study | Search for `TO ADD A CASE STUDY` and copy one `<article class="case">` block |
 | Add a dashboard | Search for `TO ADD A DASHBOARD` and follow the steps |
 | Experience, skills and education text | Edit the matching section (`id="experience"`, `id="skills"`, and so on) |
 | Icons | Copy the SVG for an icon from [feathericons.com](https://feathericons.com/) |
